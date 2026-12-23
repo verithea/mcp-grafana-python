@@ -1,0 +1,206 @@
+[
+ {
+  "name": "alerting_manage_routing"
+ },
+ {
+  "name": "alerting_rules_read"
+ },
+ {
+  "name": "alerting_silences_read"
+ },
+ {
+  "name": "analyze_loki_labels"
+ },
+ {
+  "name": "check_datasources_health"
+ },
+ {
+  "name": "diff_tempo_traces"
+ },
+ {
+  "name": "generate_deeplink"
+ },
+ {
+  "name": "get_alert_group"
+ },
+ {
+  "name": "get_annotation_tags"
+ },
+ {
+  "name": "get_annotations"
+ },
+ {
+  "name": "get_assertions"
+ },
+ {
+  "name": "get_chart_options"
+ },
+ {
+  "name": "get_current_oncall_users"
+ },
+ {
+  "name": "get_dashboard_by_uid"
+ },
+ {
+  "name": "get_dashboard_panel_queries"
+ },
+ {
+  "name": "get_dashboard_property"
+ },
+ {
+  "name": "get_dashboard_summary"
+ },
+ {
+  "name": "get_datasource"
+ },
+ {
+  "name": "get_doc"
+ },
+ {
+  "name": "get_incident"
+ },
+ {
+  "name": "get_oncall_shift"
+ },
+ {
+  "name": "get_panel_image"
+ },
+ {
+  "name": "get_plugin"
+ },
+ {
+  "name": "get_query_schema"
+ },
+ {
+  "name": "get_snapshot"
+ },
+ {
+  "name": "get_tempo_trace"
+ },
+ {
+  "name": "get_tempo_traceql_docs"
+ },
+ {
+  "name": "grafana_api_request"
+ },
+ {
+  "name": "list_alert_groups"
+ },
+ {
+  "name": "list_dashboard_versions"
+ },
+ {
+  "name": "list_datasources"
+ },
+ {
+  "name": "list_incident_custom_fields"
+ },
+ {
+  "name": "list_incidents"
+ },
+ {
+  "name": "list_loki_label_names"
+ },
+ {
+  "name": "list_loki_label_values"
+ },
+ {
+  "name": "list_oncall_escalation_chains"
+ },
+ {
+  "name": "list_oncall_integrations"
+ },
+ {
+  "name": "list_oncall_outgoing_webhooks"
+ },
+ {
+  "name": "list_oncall_schedules"
+ },
+ {
+  "name": "list_oncall_teams"
+ },
+ {
+  "name": "list_oncall_users"
+ },
+ {
+  "name": "list_prometheus_label_names"
+ },
+ {
+  "name": "list_prometheus_label_values"
+ },
+ {
+  "name": "list_prometheus_metric_metadata"
+ },
+ {
+  "name": "list_prometheus_metric_names"
+ },
+ {
+  "name": "list_provisioning_repositories"
+ },
+ {
+  "name": "list_pyroscope_label_names"
+ },
+ {
+  "name": "list_pyroscope_label_values"
+ },
+ {
+  "name": "list_pyroscope_profile_types"
+ },
+ {
+  "name": "list_snapshots"
+ },
+ {
+  "name": "list_tempo_attribute_names"
+ },
+ {
+  "name": "list_tempo_attribute_values"
+ },
+ {
+  "name": "query_loki_logs"
+ },
+ {
+  "name": "query_loki_patterns"
+ },
+ {
+  "name": "query_loki_stats"
+ },
+ {
+  "name": "query_prometheus"
+ },
+ {
+  "name": "query_prometheus_histogram"
+ },
+ {
+  "name": "query_pyroscope"
+ },
+ {
+  "name": "query_tempo_exceptions"
+ },
+ {
+  "name": "query_tempo_metrics"
+ },
+ {
+  "name": "search_dashboards"
+ },
+ {
+  "name": "search_docs"
+ },
+ {
+  "name": "search_folders"
+ },
+ {
+  "name": "search_plugin_information"
+ },
+ {
+  "name": "search_tempo_traces"
+ },
+ {
+  "name": "suggest_loki_alloy_label_config"
+ },
+ {
+  "name": "user_info"
+ },
+ {
+  "name": "validate_provisioning_file"
+ }
+]

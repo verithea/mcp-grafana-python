@@ -1,0 +1,1431 @@
+{
+ "list_teams": {
+  "not_org_scoped": false,
+  "permissions": [
+   "teams:read"
+  ],
+  "declarations": [
+   "tools/admin.go:36"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 36
+ },
+ "list_users_by_org": {
+  "not_org_scoped": false,
+  "permissions": [
+   "org.users:read"
+  ],
+  "declarations": [
+   "tools/admin.go:103"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 103
+ },
+ "list_all_roles": {
+  "not_org_scoped": false,
+  "permissions": [
+   "roles:read"
+  ],
+  "declarations": [
+   "tools/admin.go:135"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 135
+ },
+ "get_role_details": {
+  "not_org_scoped": false,
+  "permissions": [
+   "roles:read"
+  ],
+  "declarations": [
+   "tools/admin.go:162"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 162
+ },
+ "get_role_assignments": {
+  "not_org_scoped": false,
+  "permissions": [
+   "roles:read",
+   "teams.roles:read",
+   "users.roles:read"
+  ],
+  "declarations": [
+   "tools/admin.go:189"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 189
+ },
+ "list_user_roles": {
+  "not_org_scoped": false,
+  "permissions": [
+   "users.roles:read"
+  ],
+  "declarations": [
+   "tools/admin.go:217"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 217
+ },
+ "list_team_roles": {
+  "not_org_scoped": false,
+  "permissions": [
+   "teams.roles:read"
+  ],
+  "declarations": [
+   "tools/admin.go:245"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 245
+ },
+ "get_resource_permissions": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/admin.go:273"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 273,
+  "unresolved_kept": [
+   "resourcePermissionsRead..."
+  ]
+ },
+ "get_resource_description": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/admin.go:303"
+  ],
+  "go_file": "tools/admin.go",
+  "go_line": 303,
+  "unresolved_kept": [
+   "resourcePermissionsRead..."
+  ]
+ },
+ "agento11y_manage_conversations": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:444"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 444,
+  "unresolved_kept": [
+   "agento11yRead..."
+  ]
+ },
+ "agento11y_manage_generations": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:476"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 476,
+  "unresolved_kept": [
+   "agento11yRead..."
+  ]
+ },
+ "agento11y_manage_evaluators": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:762",
+   "tools/agento11y.go:822"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 762,
+  "unresolved_kept": [
+   "agento11yRead...",
+   "agento11yWrite..."
+  ]
+ },
+ "agento11y_manage_eval_rules": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:774",
+   "tools/agento11y.go:833"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 774,
+  "unresolved_kept": [
+   "agento11yRead...",
+   "agento11yWrite..."
+  ]
+ },
+ "agento11y_manage_eval_collections": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:786",
+   "tools/agento11y.go:844"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 786,
+  "unresolved_kept": [
+   "agento11yRead...",
+   "agento11yWrite..."
+  ]
+ },
+ "agento11y_manage_experiments": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:798",
+   "tools/agento11y.go:855"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 798,
+  "unresolved_kept": [
+   "agento11yRead...",
+   "agento11yWrite..."
+  ]
+ },
+ "agento11y_manage_test_suites": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y.go:810",
+   "tools/agento11y.go:866"
+  ],
+  "go_file": "tools/agento11y.go",
+  "go_line": 810,
+  "unresolved_kept": [
+   "agento11yRead...",
+   "agento11yWrite..."
+  ]
+ },
+ "agento11y_manage_agents": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/agento11y_agents.go:297"
+  ],
+  "go_file": "tools/agento11y_agents.go",
+  "go_line": 297,
+  "unresolved_kept": [
+   "agento11yRead..."
+  ]
+ },
+ "alerting_rules_read": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.rules.external:read",
+   "alert.rules:read",
+   "datasources:read",
+   "folders:read"
+  ],
+  "declarations": [
+   "tools/alerting.go:37"
+  ],
+  "go_file": "tools/alerting.go",
+  "go_line": 37
+ },
+ "alerting_rules_write": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.provisioning.provenance:write",
+   "alert.rules.external:read",
+   "alert.rules.external:write",
+   "alert.rules:create",
+   "alert.rules:delete",
+   "alert.rules:read",
+   "alert.rules:write",
+   "datasources:read",
+   "folders:read"
+  ],
+  "declarations": [
+   "tools/alerting.go:51"
+  ],
+  "go_file": "tools/alerting.go",
+  "go_line": 51
+ },
+ "alerting_manage_routing": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.notifications.external:read",
+   "alert.notifications:read"
+  ],
+  "declarations": [
+   "tools/alerting_routing.go:156"
+  ],
+  "go_file": "tools/alerting_routing.go",
+  "go_line": 156,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "alerting_routing_write": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.notifications.external:read",
+   "alert.notifications.external:write",
+   "alert.notifications.receivers:create",
+   "alert.provisioning.provenance:write",
+   "datasources:read"
+  ],
+  "declarations": [
+   "tools/alerting_routing.go:225"
+  ],
+  "go_file": "tools/alerting_routing.go",
+  "go_line": 225
+ },
+ "alerting_silences_read": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.instances:read",
+   "alert.silences:read"
+  ],
+  "declarations": [
+   "tools/alerting_silences.go:416"
+  ],
+  "go_file": "tools/alerting_silences.go",
+  "go_line": 416
+ },
+ "alerting_silences_write": {
+  "not_org_scoped": false,
+  "permissions": [
+   "alert.instances:create",
+   "alert.instances:read",
+   "alert.instances:write",
+   "alert.silences:create",
+   "alert.silences:read",
+   "alert.silences:write"
+  ],
+  "declarations": [
+   "tools/alerting_silences.go:428"
+  ],
+  "go_file": "tools/alerting_silences.go",
+  "go_line": 428
+ },
+ "get_annotations": {
+  "not_org_scoped": false,
+  "permissions": [
+   "annotations:read"
+  ],
+  "declarations": [
+   "tools/annotations.go:56"
+  ],
+  "go_file": "tools/annotations.go",
+  "go_line": 56
+ },
+ "create_annotation": {
+  "not_org_scoped": false,
+  "permissions": [
+   "annotations:create"
+  ],
+  "declarations": [
+   "tools/annotations.go:133"
+  ],
+  "go_file": "tools/annotations.go",
+  "go_line": 133
+ },
+ "update_annotation": {
+  "not_org_scoped": false,
+  "permissions": [
+   "annotations:write"
+  ],
+  "declarations": [
+   "tools/annotations.go:187"
+  ],
+  "go_file": "tools/annotations.go",
+  "go_line": 187
+ },
+ "delete_annotation": {
+  "not_org_scoped": false,
+  "permissions": [
+   "annotations:delete"
+  ],
+  "declarations": [
+   "tools/annotations.go:225"
+  ],
+  "go_file": "tools/annotations.go",
+  "go_line": 225
+ },
+ "get_annotation_tags": {
+  "not_org_scoped": false,
+  "permissions": [
+   "annotations:read"
+  ],
+  "declarations": [
+   "tools/annotations.go:266"
+  ],
+  "go_file": "tools/annotations.go",
+  "go_line": 266
+ },
+ "grafana_api_request": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/api.go:208",
+   "tools/api.go:222",
+   "tools/api.go:237"
+  ],
+  "go_file": "tools/api.go",
+  "go_line": 208
+ },
+ "get_assertions": {
+  "not_org_scoped": false,
+  "permissions": [
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/asserts.go:143"
+  ],
+  "go_file": "tools/asserts.go",
+  "go_line": 143
+ },
+ "ask_assistant": {
+  "not_org_scoped": false,
+  "permissions": [
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/assistant.go:176"
+  ],
+  "go_file": "tools/assistant.go",
+  "go_line": 176
+ },
+ "query_cloud_logging": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudlogging.go:370"
+  ],
+  "go_file": "tools/cloudlogging.go",
+  "go_line": 370,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloud_logging_projects": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudlogging.go:411"
+  ],
+  "go_file": "tools/cloudlogging.go",
+  "go_line": 411,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloud_logging_buckets": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudlogging.go:443"
+  ],
+  "go_file": "tools/cloudlogging.go",
+  "go_line": 443,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloud_logging_views": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudlogging.go:480"
+  ],
+  "go_file": "tools/cloudlogging.go",
+  "go_line": 480,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_cloudwatch": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudwatch.go:303"
+  ],
+  "go_file": "tools/cloudwatch.go",
+  "go_line": 303,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloudwatch_namespaces": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudwatch.go:419"
+  ],
+  "go_file": "tools/cloudwatch.go",
+  "go_line": 419,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloudwatch_metrics": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudwatch.go:482"
+  ],
+  "go_file": "tools/cloudwatch.go",
+  "go_line": 482,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloudwatch_dimensions": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudwatch.go:547"
+  ],
+  "go_file": "tools/cloudwatch.go",
+  "go_line": 547,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_cloudwatch_dimension_values": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/cloudwatch.go:615"
+  ],
+  "go_file": "tools/cloudwatch.go",
+  "go_line": 615,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "suggest_loki_alloy_label_config": {
+  "not_org_scoped": true,
+  "permissions": [],
+  "declarations": [
+   "tools/config.go:115"
+  ],
+  "go_file": "tools/config.go",
+  "go_line": 115
+ },
+ "get_dashboard_by_uid": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/dashboard.go:893"
+  ],
+  "go_file": "tools/dashboard.go",
+  "go_line": 893,
+  "unresolved_kept": [
+   "dashboardRead..."
+  ]
+ },
+ "update_dashboard": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboard.grafana.app/dashboards:create",
+   "dashboard.grafana.app/dashboards:update",
+   "dashboards:create",
+   "dashboards:write",
+   "folders:read"
+  ],
+  "declarations": [
+   "tools/dashboard.go:905"
+  ],
+  "go_file": "tools/dashboard.go",
+  "go_line": 905,
+  "unresolved_kept": [
+   "dashboardRead..."
+  ]
+ },
+ "get_dashboard_panel_queries": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/dashboard.go:987"
+  ],
+  "go_file": "tools/dashboard.go",
+  "go_line": 987,
+  "unresolved_kept": [
+   "dashboardRead..."
+  ]
+ },
+ "get_dashboard_property": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/dashboard.go:1040"
+  ],
+  "go_file": "tools/dashboard.go",
+  "go_line": 1040,
+  "unresolved_kept": [
+   "dashboardRead..."
+  ]
+ },
+ "get_dashboard_summary": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/dashboard.go:1156"
+  ],
+  "go_file": "tools/dashboard.go",
+  "go_line": 1156,
+  "unresolved_kept": [
+   "dashboardRead..."
+  ]
+ },
+ "list_dashboard_versions": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboards:read"
+  ],
+  "declarations": [
+   "tools/dashboard_versions.go:77"
+  ],
+  "go_file": "tools/dashboard_versions.go",
+  "go_line": 77
+ },
+ "list_datasources": {
+  "not_org_scoped": false,
+  "permissions": [
+   "datasources:read"
+  ],
+  "declarations": [
+   "tools/datasources.go:440"
+  ],
+  "go_file": "tools/datasources.go",
+  "go_line": 440
+ },
+ "create_datasource": {
+  "not_org_scoped": false,
+  "permissions": [
+   "datasources:create",
+   "datasources:read"
+  ],
+  "declarations": [
+   "tools/datasources.go:452"
+  ],
+  "go_file": "tools/datasources.go",
+  "go_line": 452
+ },
+ "update_datasource": {
+  "not_org_scoped": false,
+  "permissions": [
+   "datasources:read",
+   "datasources:write"
+  ],
+  "declarations": [
+   "tools/datasources.go:464"
+  ],
+  "go_file": "tools/datasources.go",
+  "go_line": 464
+ },
+ "get_datasource": {
+  "not_org_scoped": false,
+  "permissions": [
+   "datasources:read"
+  ],
+  "declarations": [
+   "tools/datasources.go:549"
+  ],
+  "go_file": "tools/datasources.go",
+  "go_line": 549
+ },
+ "check_datasources_health": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/datasources.go:909"
+  ],
+  "go_file": "tools/datasources.go",
+  "go_line": 909,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "search_docs": {
+  "not_org_scoped": true,
+  "permissions": [],
+  "declarations": [
+   "tools/docs.go:162"
+  ],
+  "go_file": "tools/docs.go",
+  "go_line": 162
+ },
+ "get_doc": {
+  "not_org_scoped": true,
+  "permissions": [],
+  "declarations": [
+   "tools/docs.go:232"
+  ],
+  "go_file": "tools/docs.go",
+  "go_line": 232
+ },
+ "query_elasticsearch": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/elasticsearch.go:51"
+  ],
+  "go_file": "tools/elasticsearch.go",
+  "go_line": 51,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "get_query_examples": {
+  "not_org_scoped": true,
+  "permissions": [],
+  "declarations": [
+   "tools/examples.go:289"
+  ],
+  "go_file": "tools/examples.go",
+  "go_line": 289
+ },
+ "create_folder": {
+  "not_org_scoped": false,
+  "permissions": [
+   "folders:create",
+   "folders:read",
+   "folders:write"
+  ],
+  "declarations": [
+   "tools/folder.go:43"
+  ],
+  "go_file": "tools/folder.go",
+  "go_line": 43
+ },
+ "query_graphite": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/graphite.go:243"
+  ],
+  "go_file": "tools/graphite.go",
+  "go_line": 243,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_graphite_metrics": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/graphite.go:321"
+  ],
+  "go_file": "tools/graphite.go",
+  "go_line": 321,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_graphite_tags": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/graphite.go:371"
+  ],
+  "go_file": "tools/graphite.go",
+  "go_line": 371,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_graphite_density": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/graphite.go:513"
+  ],
+  "go_file": "tools/graphite.go",
+  "go_line": 513,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_incidents": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident.go:150"
+  ],
+  "go_file": "tools/incident.go",
+  "go_line": 150,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "create_incident": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident.go:215"
+  ],
+  "go_file": "tools/incident.go",
+  "go_line": 215,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "add_activity_to_incident": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident.go:247"
+  ],
+  "go_file": "tools/incident.go",
+  "go_line": 247,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "get_incident": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident.go:287"
+  ],
+  "go_file": "tools/incident.go",
+  "go_line": 287,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "update_incident": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident.go:379"
+  ],
+  "go_file": "tools/incident.go",
+  "go_line": 379,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "list_incident_custom_fields": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/incident_custom_fields.go:92"
+  ],
+  "go_file": "tools/incident_custom_fields.go",
+  "go_line": 92,
+  "unresolved_kept": [
+   "incidentAccess..."
+  ]
+ },
+ "query_influxdb": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/influxdb.go:208"
+  ],
+  "go_file": "tools/influxdb.go",
+  "go_line": 208,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_loki_label_names": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki.go:242"
+  ],
+  "go_file": "tools/loki.go",
+  "go_line": 242,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_loki_label_values": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki.go:293"
+  ],
+  "go_file": "tools/loki.go",
+  "go_line": 293,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_loki_logs": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki.go:956"
+  ],
+  "go_file": "tools/loki.go",
+  "go_line": 956,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_loki_stats": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki.go:1075"
+  ],
+  "go_file": "tools/loki.go",
+  "go_line": 1075,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_loki_patterns": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki.go:1123"
+  ],
+  "go_file": "tools/loki.go",
+  "go_line": 1123,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "analyze_loki_labels": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/loki_label_analyzer.go:1006"
+  ],
+  "go_file": "tools/loki_label_analyzer.go",
+  "go_line": 1006,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "generate_deeplink": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/navigation.go:314",
+   "tools/navigation.go:326"
+  ],
+  "go_file": "tools/navigation.go",
+  "go_line": 314
+ },
+ "list_oncall_schedules": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.schedules:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:200"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 200
+ },
+ "get_oncall_shift": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.schedules:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:253"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 253
+ },
+ "get_current_oncall_users": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.schedules:read",
+   "grafana-irm-app.user-settings:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:324"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 324
+ },
+ "list_oncall_teams": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.user-settings:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:380"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 380
+ },
+ "list_oncall_users": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.user-settings:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:453"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 453
+ },
+ "list_alert_groups": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.alert-groups:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:545"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 545
+ },
+ "get_alert_group": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.alert-groups:read",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:619"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 619
+ },
+ "update_alert_group": {
+  "not_org_scoped": false,
+  "permissions": [
+   "grafana-irm-app.alert-groups:read",
+   "grafana-irm-app.alert-groups:write",
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/oncall.go:727"
+  ],
+  "go_file": "tools/oncall.go",
+  "go_line": 727
+ },
+ "get_plugin": {
+  "not_org_scoped": false,
+  "permissions": [
+   "plugins.app:access"
+  ],
+  "declarations": [
+   "tools/plugins.go:124"
+  ],
+  "go_file": "tools/plugins.go",
+  "go_line": 124
+ },
+ "install_plugin": {
+  "not_org_scoped": false,
+  "permissions": [
+   "plugins:install"
+  ],
+  "declarations": [
+   "tools/plugins.go:257"
+  ],
+  "go_file": "tools/plugins.go",
+  "go_line": 257
+ },
+ "search_plugin_information": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/plugins.go:426"
+  ],
+  "go_file": "tools/plugins.go",
+  "go_line": 426
+ },
+ "list_prometheus_metric_metadata": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:56"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 56,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_prometheus": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:288"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 288,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_prometheus_metric_names": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:365"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 365,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_prometheus_label_names": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:471"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 471,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_prometheus_label_values": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:531"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 531,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_prometheus_histogram": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/prometheus.go:684"
+  ],
+  "go_file": "tools/prometheus.go",
+  "go_line": 684,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_provisioning_repositories": {
+  "not_org_scoped": false,
+  "permissions": [
+   "provisioning.grafana.app/repositories:list",
+   "provisioning.repositories:read"
+  ],
+  "declarations": [
+   "tools/provisioning.go:159"
+  ],
+  "go_file": "tools/provisioning.go",
+  "go_line": 159
+ },
+ "validate_provisioning_file": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboard.grafana.app/dashboards:get",
+   "dashboards:read",
+   "folder.grafana.app/folders:get",
+   "folders:read",
+   "provisioning.grafana.app/repositories:get",
+   "provisioning.repositories:read"
+  ],
+  "declarations": [
+   "tools/provisioning.go:384"
+  ],
+  "go_file": "tools/provisioning.go",
+  "go_line": 384
+ },
+ "list_pyroscope_label_names": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/pyroscope.go:44"
+  ],
+  "go_file": "tools/pyroscope.go",
+  "go_line": 44,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_pyroscope_label_values": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/pyroscope.go:106"
+  ],
+  "go_file": "tools/pyroscope.go",
+  "go_line": 106,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_pyroscope_profile_types": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/pyroscope.go:184"
+  ],
+  "go_file": "tools/pyroscope.go",
+  "go_line": 184,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_pyroscope": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/pyroscope.go:640"
+  ],
+  "go_file": "tools/pyroscope.go",
+  "go_line": 640,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_quickwit": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/quickwit.go:257"
+  ],
+  "go_file": "tools/quickwit.go",
+  "go_line": 257,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "get_panel_image": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboards:read",
+   "datasources:explore",
+   "provisioning.repositories:read"
+  ],
+  "declarations": [
+   "tools/rendering.go:484"
+  ],
+  "go_file": "tools/rendering.go",
+  "go_line": 484,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "run_panel_query": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/run_panel_query.go:1004"
+  ],
+  "go_file": "tools/run_panel_query.go",
+  "go_line": 1004,
+  "unresolved_kept": [
+   "dashboardRead...",
+   "datasourceQuery..."
+  ]
+ },
+ "search_dashboards": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboards:read",
+   "folders:read"
+  ],
+  "declarations": [
+   "tools/search.go:115"
+  ],
+  "go_file": "tools/search.go",
+  "go_line": 115
+ },
+ "search_folders": {
+  "not_org_scoped": false,
+  "permissions": [
+   "folders:read"
+  ],
+  "declarations": [
+   "tools/search.go:148"
+  ],
+  "go_file": "tools/search.go",
+  "go_line": 148
+ },
+ "list_snapshots": {
+  "not_org_scoped": false,
+  "permissions": [
+   "snapshots:read"
+  ],
+  "declarations": [
+   "tools/snapshot.go:226"
+  ],
+  "go_file": "tools/snapshot.go",
+  "go_line": 226
+ },
+ "get_snapshot": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/snapshot.go:238"
+  ],
+  "go_file": "tools/snapshot.go",
+  "go_line": 238
+ },
+ "create_snapshot": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboards:read",
+   "snapshots:create"
+  ],
+  "declarations": [
+   "tools/snapshot.go:250"
+  ],
+  "go_file": "tools/snapshot.go",
+  "go_line": 250
+ },
+ "delete_snapshot": {
+  "not_org_scoped": false,
+  "permissions": [
+   "dashboards:write",
+   "snapshots:delete"
+  ],
+  "declarations": [
+   "tools/snapshot.go:262"
+  ],
+  "go_file": "tools/snapshot.go",
+  "go_line": 262
+ },
+ "query_sql": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/sql_tools.go:261"
+  ],
+  "go_file": "tools/sql_tools.go",
+  "go_line": 261,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_sql_databases": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/sql_tools.go:279"
+  ],
+  "go_file": "tools/sql_tools.go",
+  "go_line": 279,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_sql_tables": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/sql_tools.go:291"
+  ],
+  "go_file": "tools/sql_tools.go",
+  "go_line": 291,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "describe_sql_table": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/sql_tools.go:303"
+  ],
+  "go_file": "tools/sql_tools.go",
+  "go_line": 303,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "search_tempo_traces": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:699"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 699,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "query_tempo_metrics": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:711"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 711,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "get_tempo_trace": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:723"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 723,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "diff_tempo_traces": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:736"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 736,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_tempo_attribute_names": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:748"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 748,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "list_tempo_attribute_values": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:760"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 760,
+  "unresolved_kept": [
+   "datasourceQuery..."
+  ]
+ },
+ "get_tempo_traceql_docs": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/tempo.go:772"
+  ],
+  "go_file": "tools/tempo.go",
+  "go_line": 772
+ },
+ "user_info": {
+  "not_org_scoped": false,
+  "permissions": [],
+  "declarations": [
+   "tools/user.go:45"
+  ],
+  "go_file": "tools/user.go",
+  "go_line": 45
+ }
+}

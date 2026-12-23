@@ -1,0 +1,14 @@
+mcpg — Python-порт MCP-сервера Grafana
+Copyright 2026 watchman.company (https://watchman.company)
+
+Этот продукт включает материалы проекта grafana/mcp-grafana
+(https://github.com/grafana/mcp-grafana), Copyright Grafana Labs,
+распространяемые под Apache License 2.0.
+
+Контракты инструментов (mcpg_spec) и описания поведения получены из
+исходного кода grafana/mcp-grafana (тег v2.3.0, коммит ba53f47) и
+сверены с v2.10.0. Изменения относительно исходного проекта: реализация
+на Python, машиночитаемые контракты, профили plain/dmo/ro.
+
+Копия лицензии исходного проекта: third_party/mcp-grafana-LICENSE.
+Полный текст лицензии проекта: LICENSE.

@@ -1,0 +1,19 @@
+{
+ "spec_baseline": {
+  "tag": "v2.3.0",
+  "commit": "ba53f474b8455d1872aee6c040062546e820e0fa",
+  "commit_date": "2026-10-20T08:44:47Z",
+  "tools": 119
+ },
+ "latest_checked": "v2.10.0",
+ "latest_checked_at": "2026-12-21T04:39:00+00:00",
+ "asset": {
+  "name": "mcp-grafana_v2.10.0",
+  "sha256": "c9ff0e50fa5244639975259cb50ce4d68a5d716dba527f93306b3469aef88a9b"
+ },
+ "go_tools_full": 156,
+ "go_tools_default": 88,
+ "new_tools": 5,
+ "schema_diffs": 32,
+ "report": "pipeline/reports/upstream-v2.10.0.md"
+}

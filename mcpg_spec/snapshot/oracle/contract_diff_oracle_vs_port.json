@@ -1,0 +1,57 @@
+{
+ "oracle_tools": 119,
+ "port_tools": 119,
+ "matched_by_name": 119,
+ "only_oracle": 0,
+ "only_port": 0,
+ "fields_equal_counts": {
+  "name": 119,
+  "description": 52,
+  "inputSchema": 4,
+  "annotations": 0,
+  "_meta": 117
+ },
+ "full_match_tools": 0,
+ "field_presence_oracle": {
+  "name": 119,
+  "description": 119,
+  "inputSchema": 119,
+  "annotations": 119,
+  "_meta": 2
+ },
+ "field_presence_port": {
+  "name": 119,
+  "description": 119,
+  "inputSchema": 119,
+  "annotations": 0,
+  "_meta": 0
+ },
+ "diff_examples": {
+  "name": [],
+  "description": [
+   "agento11y_manage_agents",
+   "agento11y_manage_conversations",
+   "agento11y_manage_eval_collections"
+  ],
+  "inputSchema": [
+   "add_activity_to_incident",
+   "agento11y_manage_agents",
+   "agento11y_manage_conversations"
+  ],
+  "annotations": [
+   "add_activity_to_incident",
+   "agento11y_manage_agents",
+   "agento11y_manage_conversations"
+  ],
+  "_meta": [
+   "get_panel_image",
+   "get_tempo_trace"
+  ]
+ },
+ "example_only_oracle": [],
+ "example_only_port": [],
+ "md5": {
+  "oracle_snapshot": "a87b8fc0366a80aa4f8b4eebbde1d5d4",
+  "port_snapshot": "2f6da018f9e41c2716761a6a3635308e"
+ }
+}

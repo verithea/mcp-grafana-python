@@ -1,0 +1,324 @@
+{
+ "generator": "scripts/gen_tools.py",
+ "inputs": {
+  "contracts_schema.json": "affe9d2e0d45833f1b1115eca9ac9c49",
+  "tools_registry.csv": "f4ee8a03a131dfdb72d8fd2fdaab2d41"
+ },
+ "modules": {
+  "admin": {
+   "domain": "AddAdminTools",
+   "tools": [
+    "get_resource_description",
+    "get_resource_permissions",
+    "get_role_assignments",
+    "get_role_details",
+    "list_all_roles",
+    "list_team_roles",
+    "list_teams",
+    "list_user_roles",
+    "list_users_by_org"
+   ]
+  },
+  "agento11y": {
+   "domain": "AddAgento11yTools",
+   "tools": [
+    "agento11y_manage_conversations",
+    "agento11y_manage_eval_collections",
+    "agento11y_manage_eval_rules",
+    "agento11y_manage_evaluators",
+    "agento11y_manage_experiments",
+    "agento11y_manage_generations",
+    "agento11y_manage_test_suites"
+   ]
+  },
+  "alerting": {
+   "domain": "AddAlertingTools",
+   "tools": [
+    "alerting_rules_read",
+    "alerting_rules_write"
+   ]
+  },
+  "annotation": {
+   "domain": "AddAnnotationTools",
+   "tools": [
+    "create_annotation",
+    "delete_annotation",
+    "get_annotation_tags",
+    "get_annotations",
+    "update_annotation"
+   ]
+  },
+  "api": {
+   "domain": "AddAPITools",
+   "tools": [
+    "grafana_api_request"
+   ]
+  },
+  "asserts": {
+   "domain": "AddAssertsTools",
+   "tools": [
+    "get_assertions"
+   ]
+  },
+  "assistant": {
+   "domain": "AddAssistantTools",
+   "tools": [
+    "ask_assistant"
+   ]
+  },
+  "cloud_logging": {
+   "domain": "AddCloudLoggingTools",
+   "tools": [
+    "list_cloud_logging_buckets",
+    "list_cloud_logging_projects",
+    "list_cloud_logging_views",
+    "query_cloud_logging"
+   ]
+  },
+  "cloud_watch": {
+   "domain": "AddCloudWatchTools",
+   "tools": [
+    "list_cloudwatch_dimension_values",
+    "list_cloudwatch_dimensions",
+    "list_cloudwatch_metrics",
+    "list_cloudwatch_namespaces",
+    "query_cloudwatch"
+   ]
+  },
+  "config": {
+   "domain": "AddConfigTools",
+   "tools": [
+    "suggest_loki_alloy_label_config"
+   ]
+  },
+  "dashboard": {
+   "domain": "AddDashboardTools",
+   "tools": [
+    "get_dashboard_by_uid",
+    "get_dashboard_panel_queries",
+    "get_dashboard_property",
+    "get_dashboard_summary",
+    "update_dashboard"
+   ]
+  },
+  "datasource": {
+   "domain": "AddDatasourceTools",
+   "tools": [
+    "check_datasources_health",
+    "create_datasource",
+    "get_datasource",
+    "list_datasources",
+    "update_datasource"
+   ]
+  },
+  "docs": {
+   "domain": "AddDocsTools",
+   "tools": [
+    "get_doc",
+    "search_docs"
+   ]
+  },
+  "elasticsearch": {
+   "domain": "AddElasticsearchTools",
+   "tools": [
+    "query_elasticsearch"
+   ]
+  },
+  "folder": {
+   "domain": "AddFolderTools",
+   "tools": [
+    "create_folder"
+   ]
+  },
+  "get_query_schema": {
+   "domain": "GetQuerySchema",
+   "tools": [
+    "get_query_schema"
+   ]
+  },
+  "graphite": {
+   "domain": "AddGraphiteTools",
+   "tools": [
+    "list_graphite_metrics",
+    "list_graphite_tags",
+    "query_graphite",
+    "query_graphite_density"
+   ]
+  },
+  "incident": {
+   "domain": "AddIncidentTools",
+   "tools": [
+    "add_activity_to_incident",
+    "create_incident",
+    "get_incident",
+    "list_incidents",
+    "update_incident"
+   ]
+  },
+  "influx_db": {
+   "domain": "AddInfluxDBTools",
+   "tools": [
+    "query_influxdb"
+   ]
+  },
+  "loki": {
+   "domain": "AddLokiTools",
+   "tools": [
+    "list_loki_label_names",
+    "list_loki_label_values",
+    "query_loki_logs",
+    "query_loki_patterns",
+    "query_loki_stats"
+   ]
+  },
+  "loki_label_analyzer": {
+   "domain": "AddLokiLabelAnalyzerTools",
+   "tools": [
+    "analyze_loki_labels"
+   ]
+  },
+  "navigation": {
+   "domain": "AddNavigationTools",
+   "tools": [
+    "generate_deeplink"
+   ]
+  },
+  "new_datasource_values": {
+   "domain": "newDatasourceValues",
+   "tools": [
+    "query_datasource"
+   ]
+  },
+  "on_call": {
+   "domain": "AddOnCallTools",
+   "tools": [
+    "get_alert_group",
+    "get_current_oncall_users",
+    "get_oncall_shift",
+    "list_alert_groups",
+    "list_oncall_schedules",
+    "list_oncall_teams",
+    "list_oncall_users",
+    "update_alert_group"
+   ]
+  },
+  "on_call_routing": {
+   "domain": "AddOnCallRoutingTools",
+   "tools": [
+    "list_oncall_escalation_chains",
+    "list_oncall_integrations",
+    "list_oncall_outgoing_webhooks"
+   ]
+  },
+  "plugin": {
+   "domain": "AddPluginTools",
+   "tools": [
+    "get_plugin",
+    "install_plugin",
+    "search_plugin_information"
+   ]
+  },
+  "prometheus": {
+   "domain": "AddPrometheusTools",
+   "tools": [
+    "list_prometheus_label_names",
+    "list_prometheus_label_values",
+    "list_prometheus_metric_metadata",
+    "list_prometheus_metric_names",
+    "query_prometheus",
+    "query_prometheus_histogram"
+   ]
+  },
+  "provisioning": {
+   "domain": "AddProvisioningTools",
+   "tools": [
+    "list_provisioning_repositories",
+    "validate_provisioning_file"
+   ]
+  },
+  "pyroscope": {
+   "domain": "AddPyroscopeTools",
+   "tools": [
+    "list_pyroscope_label_names",
+    "list_pyroscope_label_values",
+    "list_pyroscope_profile_types",
+    "query_pyroscope"
+   ]
+  },
+  "quickwit": {
+   "domain": "AddQuickwitTools",
+   "tools": [
+    "query_quickwit"
+   ]
+  },
+  "rendering": {
+   "domain": "AddRenderingTools",
+   "tools": [
+    "get_panel_image"
+   ]
+  },
+  "run_panel_query": {
+   "domain": "AddRunPanelQueryTools",
+   "tools": [
+    "run_panel_query"
+   ]
+  },
+  "search": {
+   "domain": "AddSearchTools",
+   "tools": [
+    "search_dashboards",
+    "search_folders"
+   ]
+  },
+  "snapshot": {
+   "domain": "AddSnapshotTools",
+   "tools": [
+    "create_snapshot",
+    "delete_snapshot",
+    "get_snapshot",
+    "list_snapshots"
+   ]
+  },
+  "sql": {
+   "domain": "AddSQLTools",
+   "tools": [
+    "describe_sql_table",
+    "list_sql_databases",
+    "list_sql_tables",
+    "query_sql"
+   ]
+  },
+  "tempo": {
+   "domain": "AddTempoTools",
+   "tools": [
+    "diff_tempo_traces",
+    "get_tempo_trace",
+    "get_tempo_traceql_docs",
+    "list_tempo_attribute_names",
+    "list_tempo_attribute_values",
+    "query_tempo_metrics",
+    "search_tempo_traces"
+   ]
+  },
+  "unassigned": {
+   "domain": "unassigned",
+   "tools": [
+    "agento11y_manage_agents",
+    "alerting_manage_routing",
+    "alerting_routing_write",
+    "alerting_silences_read",
+    "alerting_silences_write",
+    "list_dashboard_versions",
+    "list_incident_custom_fields"
+   ]
+  },
+  "user": {
+   "domain": "AddUserTools",
+   "tools": [
+    "user_info"
+   ]
+  }
+ },
+ "spec_source": "snapshot",
+ "tools": 119
+}

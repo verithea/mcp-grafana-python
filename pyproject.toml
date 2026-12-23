@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpg"
+version = "0.2.0"
+description = "MCP-сервер Grafana — Python-порт grafana/mcp-grafana по спецификации SDD"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Порт по спецификации SDD v1.0; исходный Go-сервер — Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+mcpg = "mcpg.__main__:main"
+
+[tool.setuptools]
+packages = ["mcpg", "mcpg.clients", "mcpg.core", "mcpg.resources", "mcpg.testing", "mcpg.tests", "mcpg.tools", "mcpg_spec"]
+
+[tool.setuptools.package-data]
+mcpg_spec = ["snapshot/*.json", "snapshot/*.csv", "snapshot/oracle/*.json"]
+mcpg = ["tools/expected_implemented.json", "data/*.json", "data/ui/*"]
